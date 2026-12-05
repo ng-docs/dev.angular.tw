@@ -6989,7 +6989,7 @@ var UntypedFormBuilder = _UntypedFormBuilder;
     }]
   }], null, null);
 })();
-var VERSION = new Version("0.0.0");
+var VERSION = new Version("20.3.36");
 var _FormsModule = class _FormsModule {
   /**
    * @description

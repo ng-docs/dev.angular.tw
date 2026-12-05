@@ -3832,7 +3832,7 @@ function isPlatformServer(platformId) {
   return platformId === PLATFORM_SERVER_ID;
 }
 __name(isPlatformServer, "isPlatformServer");
-var VERSION = new Version("0.0.0");
+var VERSION = new Version("20.3.36");
 var _ViewportScroller = class _ViewportScroller {
 };
 __name(_ViewportScroller, "ViewportScroller");

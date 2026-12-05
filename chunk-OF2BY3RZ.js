@@ -6274,7 +6274,7 @@ function provideRouterInitializer() {
 __name(provideRouterInitializer, "provideRouterInitializer");
 
 // node_modules/@angular/router/fesm2022/router.mjs
-var VERSION = new Version("0.0.0");
+var VERSION = new Version("20.3.36");
 
 export {
   createUrlTreeFromSnapshot,

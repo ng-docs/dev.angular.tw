@@ -3297,7 +3297,7 @@ var _Version = class _Version {
 };
 __name(_Version, "Version");
 var Version = _Version;
-var VERSION = /* @__PURE__ */ new Version("0.0.0");
+var VERSION = /* @__PURE__ */ new Version("20.3.36");
 var ERROR_DETAILS_PAGE_BASE_URL = (() => {
   const versionSubDomain = VERSION.major !== "0" ? `v${VERSION.major}.` : "";
   return `https://${versionSubDomain}angular.dev/errors`;

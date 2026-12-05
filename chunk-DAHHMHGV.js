@@ -4663,7 +4663,7 @@ function provideClientHydration(...features) {
   return makeEnvironmentProviders([typeof ngDevMode !== "undefined" && ngDevMode ? provideZoneJsCompatibilityDetector() : [], typeof ngDevMode !== "undefined" && ngDevMode ? provideEnabledBlockingInitialNavigationDetector() : [], withDomHydration(), featuresKind.has(HydrationFeatureKind.NoHttpTransferCache) || hasHttpTransferCacheOptions ? [] : withHttpTransferCache({}), providers]);
 }
 __name(provideClientHydration, "provideClientHydration");
-var VERSION = new Version("0.0.0");
+var VERSION = new Version("20.3.36");
 
 export {
   bootstrapApplication,
